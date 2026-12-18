@@ -2,6 +2,7 @@
 export default {
   content: ['./index.html', './src/**/*.{js,jsx}'],
   theme: {
+<<<<<<< HEAD
     extend: {
       fontFamily: {
         sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
@@ -17,6 +18,9 @@ export default {
           'radial-gradient(at 15% 15%, rgba(20, 184, 166, 0.14) 0px, transparent 52%), radial-gradient(at 85% 20%, rgba(16, 185, 129, 0.12) 0px, transparent 48%), radial-gradient(at 50% 90%, rgba(245, 158, 11, 0.06) 0px, transparent 55%)',
       },
     },
+=======
+    extend: {},
+>>>>>>> 11747dd272a1848ff2edd9d0addc48d6ce659eb5
   },
   plugins: [],
 };

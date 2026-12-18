@@ -2,12 +2,17 @@ import { Link } from 'react-router-dom';
 import products from '../data/products.json';
 import { getWhatsAppUrl } from '../config/contact';
 import ProductCard from '../components/ProductCard';
+<<<<<<< HEAD
 import { ArrowRightIcon, CheckIcon, SparkleIcon, WhatsAppIcon } from '../components/Icons';
+=======
+import { WhatsAppIcon } from '../components/Icons';
+>>>>>>> 11747dd272a1848ff2edd9d0addc48d6ce659eb5
 
 const categories = [...new Set(products.map((p) => p.category))];
 
 export default function Home() {
   const featured = products.slice(0, 3);
+<<<<<<< HEAD
   const heroProducts = products.slice(0, 3);
 
   return (
@@ -40,17 +45,45 @@ export default function Home() {
               >
                 <span>Browse Products</span>
                 <ArrowRightIcon className="h-4 w-4" />
+=======
+
+  return (
+    <div>
+      <section className="bg-gradient-to-b from-teal-50/70 to-white">
+        <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+          <div className="max-w-2xl">
+            <span className="inline-block rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-800">
+              Andikkode, Kozhikode · Retail & Wholesale
+            </span>
+            <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-5xl">
+              Everyday cleaning essentials, direct & dependable.
+            </h1>
+            <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
+              Detergent liquid, handwash, dishwash liquid, detergent powder, and soaps supplied for households, shops, and bulk buyers across Kozhikode.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link
+                to="/products"
+                className="inline-flex items-center justify-center rounded-full bg-teal-600 px-6 py-3 text-sm font-semibold text-white hover:bg-teal-700"
+              >
+                Browse Products
+>>>>>>> 11747dd272a1848ff2edd9d0addc48d6ce659eb5
               </Link>
               <a
                 href={getWhatsAppUrl('Hello Sagara Marketing, I would like to enquire about your products.')}
                 target="_blank"
                 rel="noopener noreferrer"
+<<<<<<< HEAD
                 className="inline-flex items-center gap-2 rounded-full border border-slate-300/90 bg-white/90 px-6 py-3.5 text-sm font-semibold text-slate-800 shadow-sm backdrop-blur-sm transition-all hover:border-teal-500 hover:text-teal-700"
+=======
+                className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 hover:border-teal-600 hover:text-teal-700"
+>>>>>>> 11747dd272a1848ff2edd9d0addc48d6ce659eb5
               >
                 <WhatsAppIcon className="h-4 w-4 text-teal-600" />
                 <span>WhatsApp Enquiry</span>
               </a>
             </div>
+<<<<<<< HEAD
 
             <div className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-slate-200/70 pt-6">
               <div>
@@ -125,10 +158,13 @@ export default function Home() {
                 <ArrowRightIcon className="h-4 w-4" />
               </Link>
             </div>
+=======
+>>>>>>> 11747dd272a1848ff2edd9d0addc48d6ce659eb5
           </div>
         </div>
       </section>
 
+<<<<<<< HEAD
       {/* Categories */}
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="flex items-end justify-between gap-4">
@@ -194,6 +230,35 @@ export default function Home() {
           </Link>
         </div>
 
+=======
+      <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+        <div className="flex items-center justify-between">
+          <h2 className="text-lg font-bold text-slate-900 sm:text-xl">Categories</h2>
+          <Link to="/products" className="text-sm font-medium text-teal-700 hover:underline">
+            View all
+          </Link>
+        </div>
+        <div className="mt-4 flex flex-wrap gap-2.5">
+          {categories.map((category) => (
+            <Link
+              key={category}
+              to={`/products?category=${encodeURIComponent(category)}`}
+              className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:border-teal-600 hover:bg-teal-50 hover:text-teal-700"
+            >
+              {category}
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+        <div className="flex items-center justify-between">
+          <h2 className="text-lg font-bold text-slate-900 sm:text-xl">Featured Products</h2>
+          <Link to="/products" className="text-sm font-medium text-teal-700 hover:underline">
+            All {products.length} products
+          </Link>
+        </div>
+>>>>>>> 11747dd272a1848ff2edd9d0addc48d6ce659eb5
         <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((product) => (
             <ProductCard key={product.id} product={product} />
@@ -201,6 +266,7 @@ export default function Home() {
         </div>
       </section>
 
+<<<<<<< HEAD
       {/* Retail & Wholesale Banner */}
       <section className="mx-auto max-w-6xl px-4 pb-16 pt-10 sm:px-6">
         <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-slate-950 via-teal-950 to-emerald-950 p-6 text-white shadow-card-hover sm:p-10">
@@ -248,6 +314,21 @@ export default function Home() {
                 </li>
               </ul>
             </div>
+=======
+      <section className="mx-auto max-w-6xl px-4 pb-16 pt-6 sm:px-6">
+        <div className="grid gap-4 rounded-2xl border border-teal-100 bg-teal-50/60 p-6 sm:grid-cols-2 sm:p-8">
+          <div>
+            <h3 className="text-base font-bold text-slate-900">Retail & Home Supply</h3>
+            <p className="mt-1.5 text-sm text-slate-600">
+              Single-pack cleaning essentials at transparent everyday prices.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-base font-bold text-slate-900">Wholesale & Bulk Orders</h3>
+            <p className="mt-1.5 text-sm text-slate-600">
+              Special bulk pricing for stores, hostels, and institutions in Kozhikode.
+            </p>
+>>>>>>> 11747dd272a1848ff2edd9d0addc48d6ce659eb5
           </div>
         </div>
       </section>
