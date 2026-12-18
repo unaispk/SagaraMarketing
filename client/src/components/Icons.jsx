@@ -51,7 +51,6 @@ export function CloseIcon({ className = 'w-5 h-5' }) {
     </svg>
   );
 }
-<<<<<<< HEAD
 
 export function SparkleIcon({ className = 'w-4 h-4' }) {
   return (
@@ -113,5 +112,3 @@ export function MapPinIcon({ className = 'w-4 h-4' }) {
     </svg>
   );
 }
-=======
->>>>>>> 11747dd272a1848ff2edd9d0addc48d6ce659eb5
