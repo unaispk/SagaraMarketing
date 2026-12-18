@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sm-01",
+    "name": "Sagara Liquid Detergent",
+    "category": "Detergent Liquid",
+    "size": "1 L",
+    "retailPrice": 140,
+    "wholesalePrice": 115,
+    "minWholesaleQty": 10,
+    "image": "/images/detergent-liquid.svg"
+  },
+  {
+    "id": "sm-02",
+    "name": "Fresh Herbal Handwash",
+    "category": "Handwash",
+    "size": "500 ml",
+    "retailPrice": 95,
+    "wholesalePrice": 78,
+    "minWholesaleQty": 12,
+    "image": "/images/handwash.svg"
+  },
+  {
+    "id": "sm-03",
+    "name": "Lemon Dishwash Liquid",
+    "category": "Dishwash Liquid",
+    "size": "500 ml",
+    "retailPrice": 85,
+    "wholesalePrice": 70,
+    "minWholesaleQty": 12,
+    "image": "/images/dishwash-liquid.svg"
+  },
+  {
+    "id": "sm-04",
+    "name": "Power Wash Detergent Powder",
+    "category": "Detergent Powder",
+    "size": "1 kg",
+    "retailPrice": 110,
+    "wholesalePrice": 90,
+    "minWholesaleQty": 10,
+    "image": "/images/detergent-powder.svg"
+  },
+  {
+    "id": "sm-05",
+    "name": "Pure Care Cleaning Soap",
+    "category": "Soap",
+    "size": "250 g",
+    "retailPrice": 35,
+    "wholesalePrice": 28,
+    "minWholesaleQty": 24,
+    "image": "/images/soap.svg"
+  },
+  {
+    "id": "sm-06",
+    "name": "Pine Fresh Floor Cleaner",
+    "category": "Floor & Surface",
+    "size": "1 L",
+    "retailPrice": 120,
+    "wholesalePrice": 98,
+    "minWholesaleQty": 10,
+    "image": "/images/floor-cleaner.svg"
+  }
+]

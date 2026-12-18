@@ -1,0 +1,6 @@
+{
+  "name": "sagara-marketing-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend API for Sagara Marketing (Phase 3)"
+}
